@@ -1,0 +1,138 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+html{
+    font-size: 62.5%;
+}
+body{
+    font-size: 1.6rem;
+}
+header{
+    background-color: black;
+    width: 100%;
+    height: 10rem;
+}
+h1{
+    color: white;
+    font-size: 3em;
+    font-family: 'Bebas Neue', cursive;
+    text-align: center;
+}
+h3{
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+nav{
+   background-color: burlywood;
+    width: 100%;
+    height: 12rem;
+}
+ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    list-style-type: none;
+}
+nav .one {
+    color: rgba(19, 13, 10, 0.753);
+    font-size: 2rem;
+   
+    
+}
+nav .one figure a {
+    text-decoration: none;
+    color: black;
+    text-align: center;
+}
+.box img{
+    width: 20rem;
+    height: 25rem;
+}
+
+
+ .box {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+ figcaption{
+    
+    background-color: black;
+    color: white;
+    margin: 0;
+    padding: 0;
+}
+
+section .box a{
+    text-decoration: none;
+}
+
+
+footer{
+    background-color: black;
+    width: 100%; 
+    height: 4rem;
+}
+.two{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+.two li{
+    color: white;
+    text-align: center;
+    font-size: 2rem ;
+}
+article{
+    width: 100%;
+    height: 1rem;
+}
+
+
+nav .one a:active{
+    text-decoration: none;
+    
+}
+nav .one a:hover{
+    text-decoration: none;
+    opacity: 0.5;
+    
+}
+section .box a:active figcaption{
+    text-decoration: none;
+    
+}
+section .box a:hover figcaption{
+    text-decoration: none;
+    opacity: 0.5;
+}
+a.float img{
+	position:fixed;
+	width: 50px;
+	height:50px;
+	bottom:5rem;
+	right:7rem;
+	background-color:#25d366;
+	color:#FFF;
+	border-radius:50%;
+	text-align:center;
+  font-size:50px;
+	box-shadow: 2px 2px 2px 2px #999;
+  z-index:100;
+}
+ a.float img:hover {
+	text-decoration: none;
+	opacity: 0.5;
+}
+
+ a.my-float img{
+	margin-top:16px;
+}
+
+
+
+    
+    
